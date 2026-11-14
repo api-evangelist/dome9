@@ -11,6 +11,12 @@ artifacts:
   capabilities/dome9-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   conformance/dome9-conformance.yml:
     method: derived
     evidence: declared in the artifact
@@ -35,13 +41,16 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/dome9-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -105,6 +114,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/dome9-lifecycle.yml:
@@ -711,9 +723,78 @@ artifacts:
   openapi/dome9-user-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/dome9-access-lease-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-access-lease-invitation-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-account-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-account-trust-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-accountpollinginterval-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-agent-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-agentless-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-alert-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-alibaba-cloud-account-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/dome9-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/dome9-application-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-assessmenthistory-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-audit-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-app-sync-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-backup-vault-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-cloud-account-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-config-settings-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-customer-gateway-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-ecs-task-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-eks-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-elastic-ip-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-elasticsearch-domain-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-emr-cluster-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/dome9-aws-load-balancers-network-interfaces-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   packages/dome9-packages.yml:
     method: searched
     evidence: declared in the artifact
